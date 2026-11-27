@@ -1,16 +1,18 @@
 :root {
   font-family: Arial, sans-serif;
 
-  --color-background: #f7f7f9;
+  --color-background: #f5f1fb;
   --color-surface: #ffffff;
-  --color-surface-secondary: #e5e5e8;
-  --color-text: #242428;
-  --color-text-muted: #71717a;
-  --color-border: #dedee3;
+  --color-surface-secondary: #eee8f6;
+  --color-text: #302a3d;
+  --color-text-muted: #797185;
+  --color-border: #e2d9ed;
+  --color-primary: #6750a4;
+  --color-primary-soft: #e8def8;
+  --color-focus: #6750a4;
   --color-danger: #b42318;
   --color-success: #3f7d58;
-  --color-success-soft: #dcecdf;
-  --color-focus: #3157d5;
+  --color-success-soft: #e4f1e8;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -26,9 +28,6 @@
   --page-max-width: 70rem;
   --header-height: 6.5rem;
   --footer-height: 6rem;
-
-  --color-primary: #6750a4;
-  --color-primary-soft: #e8def8;
 }
 
 * {

@@ -32,7 +32,7 @@ function AuthPage({ onLogin, onRegister }: AuthPageProps) {
     setError("");
 
     if (mode === "register" && password !== confirmPassword) {
-      setError("两次输入的密码不一致。");
+      setError("两次输入的密码不一致");
       return;
     }
 
@@ -59,13 +59,8 @@ function AuthPage({ onLogin, onRegister }: AuthPageProps) {
     <section className="auth-page">
       <div className="auth-card">
         <header className="auth-header">
-          <p className="auth-eyebrow">TASK MANAGER</p>
+          <p className="auth-eyebrow">任务管理器</p>
           <h1>{mode === "login" ? "欢迎回来" : "创建账户"}</h1>
-          <p>
-            {mode === "login"
-              ? "登录后继续管理你的任务。"
-              : "注册后会自动登录你的新账户。"}
-          </p>
         </header>
 
         <div className="auth-tabs" aria-label="登录或注册">

@@ -43,10 +43,8 @@ function getCompletionStats(tasks: Task[]): CompletionStats {
 function getCurrentWeekRange() {
   const today = new Date();
 
-  // JavaScript 中：星期日是 0，星期一是 1
   const dayOfWeek = today.getDay();
 
-  // 将星期一作为一周的第一天
   const daysSinceMonday = (dayOfWeek + 6) % 7;
 
   const weekStart = new Date(today);
@@ -105,7 +103,7 @@ function ProgressPage({
       >
         ←
       </Link>
-      <h1>Analytics</h1>
+      <h1>完成度统计</h1>
     </header>
 
     <section
@@ -186,7 +184,7 @@ function ProgressPage({
 
       {projectStats.length === 0 ? (
         <p className="progress-empty">
-          还没有项目分类。
+          没有项目分类。
         </p>
       ) : (
         <div className="project-progress-list">

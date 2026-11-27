@@ -237,7 +237,7 @@ function HomePage({
 
               <h2>这一天还没有任务</h2>
 
-              <p>点击右上角的添加按钮，安排一个新任务。</p>
+              <p>请点击右上角的添加按钮，添加新任务</p>
 
               <button
                 type="button"
